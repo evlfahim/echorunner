@@ -7,7 +7,11 @@
     "test": "vitest run",
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "build:core": "tsc -p tsconfig.core.json",
+    "cli": "npm run build:core && node bin/echo-runner.mjs",
+    "serve": "node bin/echo-runner.mjs serve",
+    "run": "node bin/echo-runner.mjs run"
   },
   "keywords": [],
   "author": "",
@@ -17,5 +21,8 @@
     "vite": "^8.4.1",
     "vitest": "^5.1.2"
   },
-  "type": "module"
+  "type": "module",
+  "bin": {
+    "echo-runner": "bin/echo-runner.mjs"
+  }
 }

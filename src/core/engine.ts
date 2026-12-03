@@ -1,4 +1,4 @@
-import { createRng, range, int, pick, type Rng } from './rng';
+import { createRng, range, int, pick, type Rng } from './rng.js';
 
 export interface Door {
   id: string;

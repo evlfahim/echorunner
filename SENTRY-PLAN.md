@@ -30,7 +30,7 @@ Core engine (echo simulation, door reveal, path reroute) lives in a DOM-free Typ
 - [x] 2. Write core engine: echo pulse simulation, hidden-door reveal radius, path reroute logic with seeded RNG
 - [x] 3. Add unit tests for echo reveal and reroute determinism; run vitest
 - [x] 4. Build browser UI: canvas track, player, echo visuals, WebAudio pulses
-- [ ] 5. Add CLI: echo-runner serve (dev server) and echo-runner run (headless seeded run, JSON report)
+- [x] 5. Add CLI: echo-runner serve (dev server) and echo-runner run (headless seeded run, JSON report)
 - [ ] 6. Add headless JSON report test and verify CLI output
 - [ ] 7. Add plugin entry point: export core API and a minimal plugin manifest
 - [ ] 8. Add README with run instructions and plugin-wrapping guide
