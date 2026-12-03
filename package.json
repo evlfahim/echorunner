@@ -2,7 +2,7 @@
   "name": "echorunner",
   "version": "1.0.0",
   "description": "Local-first browser runner where echoes reveal hidden doors and reroute the path",
-  "main": "dist/index.js",
+  "main": "plugin/index.js",
   "scripts": {
     "test": "vitest run",
     "dev": "vite",
@@ -24,5 +24,21 @@
   "type": "module",
   "bin": {
     "echo-runner": "bin/echo-runner.mjs"
-  }
+  },
+  "types": "plugin/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./plugin/index.d.ts",
+      "import": "./plugin/index.js"
+    },
+    "./core": {
+      "types": "./dist/core/index.d.ts",
+      "import": "./dist/core/index.js"
+    }
+  },
+  "files": [
+    "plugin",
+    "dist/core",
+    "bin"
+  ]
 }

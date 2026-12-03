@@ -1,0 +1,9 @@
+{
+  "name": "echorunner",
+  "version": "1.0.0",
+  "description": "Local-first browser runner where echoes reveal hidden doors and reroute the path",
+  "type": "plugin",
+  "entry": "./index.js",
+  "hooks": ["run"],
+  "engines": { "node": ">=18" }
+}
