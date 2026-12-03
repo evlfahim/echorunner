@@ -35,6 +35,6 @@ Core engine (echo simulation, door reveal, path reroute) lives in a DOM-free Typ
 - [x] 7. Add plugin entry point: export core API and a minimal plugin manifest
 - [x] 8. Add README with run instructions and plugin-wrapping guide
 - [x] 9. Make vite build preserve dist/core (or document build:core after build) and add a prebuild check
-- [ ] 10. Improve CLI missing-core error to a clear one-line message with exit 2 and a hint to run npm run build:core
+- [x] 10. Improve CLI missing-core error to a clear one-line message with exit 2 and a hint to run npm run build:core
 - [ ] 11. Align README example report with actual CLI output and note the build ordering in Quick start
 - [ ] 12. Add a minimal browser UI smoke test or headless render check for main.ts/renderer/audio

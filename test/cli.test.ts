@@ -55,3 +55,21 @@ describe('echo-runner CLI', () => {
     expect(res.stderr).toContain('Usage');
   });
 });
+
+describe('echo-runner CLI missing core', () => {
+  it('exits 2 with a one-line hint when dist/core is missing', async () => {
+    const { renameSync, existsSync } = await import('node:fs');
+    const coreDir = path.join(root, 'dist', 'core');
+    const backup = path.join(root, 'dist', 'core.bak');
+    const had = existsSync(coreDir);
+    if (had) renameSync(coreDir, backup);
+    try {
+      const res = runCli(['run', '--seed', '42']);
+      expect(res.status).toBe(2);
+      expect(res.stderr.trim().split('\n')).toHaveLength(1);
+      expect(res.stderr).toContain('npm run build:core');
+    } finally {
+      if (had) renameSync(backup, coreDir);
+    }
+  });
+});

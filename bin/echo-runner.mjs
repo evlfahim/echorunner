@@ -35,10 +35,9 @@ async function loadCore() {
   const corePath = path.join(root, 'dist', 'core', 'index.js');
   try {
     return await import(pathToFileURL(corePath).href);
-  } catch (err) {
-    console.error('Core not built. Run `npm run build:core` first.');
-    console.error(String(err));
-    process.exit(1);
+  } catch {
+    console.error('echo-runner: core not built — run `npm run build:core` first.');
+    process.exit(2);
   }
 }
 
