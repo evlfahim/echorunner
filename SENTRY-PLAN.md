@@ -33,4 +33,4 @@ Core engine (echo simulation, door reveal, path reroute) lives in a DOM-free Typ
 - [x] 5. Add CLI: echo-runner serve (dev server) and echo-runner run (headless seeded run, JSON report)
 - [x] 6. Add headless JSON report test and verify CLI output
 - [x] 7. Add plugin entry point: export core API and a minimal plugin manifest
-- [ ] 8. Add README with run instructions and plugin-wrapping guide
+- [x] 8. Add README with run instructions and plugin-wrapping guide
