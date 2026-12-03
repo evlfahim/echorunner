@@ -10,6 +10,8 @@ npm run build:core   # compile the DOM-free core to dist/core
 npm run serve        # start the dev server (or: npm run dev)
 ```
 
+Note on build ordering: `npm run build` (vite) runs `build:core` first via a `prebuild` hook and does not wipe `dist/core` (`emptyOutDir: false`), so `dist/core` is always present after a production build. If you run `vite build` directly, run `npm run build:core` afterwards. The CLI needs `dist/core` — if it is missing, `echo-runner run` exits 2 with a hint to run `npm run build:core`.
+
 Open the printed URL (default http://localhost:5173). Use **Start/Pause**, **Step**, **Reset**, set a seed, and toggle sound.
 
 ## CLI
@@ -34,9 +36,14 @@ Example report:
   "doorsTotal": 8,
   "forksRerouted": 5,
   "forksTotal": 5,
+  "events": [
+    { "type": "echo", "step": 1, "detail": "echo #0 at 10" }
+  ],
   "passed": true
 }
 ```
+
+The full report also includes an `events` array (one entry per echo/reveal/reroute, 113 entries for seed 42); the example above shows the summary fields plus the first event.
 
 ## How it works
 
