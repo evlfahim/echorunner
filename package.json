@@ -11,7 +11,8 @@
     "build:core": "tsc -p tsconfig.core.json",
     "cli": "npm run build:core && node bin/echo-runner.mjs",
     "serve": "node bin/echo-runner.mjs serve",
-    "run": "node bin/echo-runner.mjs run"
+    "run": "node bin/echo-runner.mjs run",
+    "prebuild": "npm run build:core"
   },
   "keywords": [],
   "author": "",
