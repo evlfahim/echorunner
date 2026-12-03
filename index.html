@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EchoRunner</title>
+    <link rel="stylesheet" href="/src/ui/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <h1>EchoRunner</h1>
+        <div class="controls">
+          <label>Seed <input id="seed" type="number" value="42" /></label>
+          <button id="start">Start</button>
+          <button id="step">Step</button>
+          <button id="reset">Reset</button>
+          <label class="sound"><input id="sound" type="checkbox" checked /> Sound</label>
+        </div>
+      </header>
+      <canvas id="track" width="960" height="480"></canvas>
+      <div id="hud">
+        <span id="hud-step">Step 0</span>
+        <span id="hud-doors">Doors 0/0</span>
+        <span id="hud-forks">Forks 0/0</span>
+        <span id="hud-dist">0m</span>
+      </div>
+      <footer><p>Each step emits an echo pulse that reveals hidden doors within its radius. Echoes guide rerouting at forks.</p></footer>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

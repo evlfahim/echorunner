@@ -1,0 +1,12 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #0d1020; color: #e8ecff; font-family: system-ui, sans-serif; }
+#app { max-width: 1000px; margin: 0 auto; padding: 16px; }
+header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+h1 { font-size: 1.4rem; margin: 0; letter-spacing: 0.05em; }
+.controls { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+button, input[type=number] { background: #1c2242; color: #e8ecff; border: 1px solid #39406e; border-radius: 6px; padding: 6px 12px; cursor: pointer; font-size: 0.9rem; }
+button:hover { background: #28305c; }
+label { font-size: 0.8rem; color: #aab3d8; display: flex; align-items: center; gap: 4px; }
+#track { width: 100%; background: #141833; border: 1px solid #2a3054; border-radius: 10px; margin-top: 12px; }
+#hud { display: flex; gap: 16px; margin-top: 10px; font-variant-numeric: tabular-nums; color: #9fe8c1; }
+footer { margin-top: 12px; color: #6b7396; font-size: 0.8rem; }
