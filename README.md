@@ -59,7 +59,7 @@ The full report also includes an `events` array (one entry per echo/reveal/rerou
 - `src/main.ts` — browser wiring (HUD, controls).
 - `bin/echo-runner.mjs` — CLI (`serve`, `run`).
 - `plugin/` — plugin entry point + manifest.
-- `test/` — vitest suite (engine, reroute, CLI, plugin).
+- `test/` — vitest suite (engine, reroute, CLI, plugin, headless UI smoke).
 
 ## Development
 
