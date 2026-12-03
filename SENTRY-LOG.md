@@ -1,0 +1,1 @@
+- 2026-12-03 09:28 Step 1 done: npm init done; installed typescript, vite, vitest; package.json set (type: module, test/dev/build scripts); tsconfig.json added; vitest smoke test passes via npm test.

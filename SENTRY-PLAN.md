@@ -27,7 +27,7 @@ Core engine (echo simulation, door reveal, path reroute) lives in a DOM-free Typ
 
 ## Steps
 - [x] 1. npm init and install typescript, vite, vitest; add npm test script
-- [ ] 2. Write core engine: echo pulse simulation, hidden-door reveal radius, path reroute logic with seeded RNG
+- [x] 2. Write core engine: echo pulse simulation, hidden-door reveal radius, path reroute logic with seeded RNG
 - [ ] 3. Add unit tests for echo reveal and reroute determinism; run vitest
 - [ ] 4. Build browser UI: canvas track, player, echo visuals, WebAudio pulses
 - [ ] 5. Add CLI: echo-runner serve (dev server) and echo-runner run (headless seeded run, JSON report)
