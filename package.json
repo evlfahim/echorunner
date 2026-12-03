@@ -1,0 +1,21 @@
+{
+  "name": "echorunner",
+  "version": "1.0.0",
+  "description": "Local-first browser runner where echoes reveal hidden doors and reroute the path",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "vitest run",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  },
+  "type": "module"
+}

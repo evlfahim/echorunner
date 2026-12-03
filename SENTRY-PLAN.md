@@ -26,7 +26,7 @@ TypeScript + Vite + plain Canvas/WebAudio in the browser, Node CLI wrapper (no p
 Core engine (echo simulation, door reveal, path reroute) lives in a DOM-free TypeScript package; the browser UI and the Node CLI are thin adapters. Wrap as a plugin by importing the core and registering a runner hook (e.g., Sentry-style plugin that runs EchoRunner headlessly and reports the JSON result).
 
 ## Steps
-- [ ] 1. npm init and install typescript, vite, vitest; add npm test script
+- [x] 1. npm init and install typescript, vite, vitest; add npm test script
 - [ ] 2. Write core engine: echo pulse simulation, hidden-door reveal radius, path reroute logic with seeded RNG
 - [ ] 3. Add unit tests for echo reveal and reroute determinism; run vitest
 - [ ] 4. Build browser UI: canvas track, player, echo visuals, WebAudio pulses
